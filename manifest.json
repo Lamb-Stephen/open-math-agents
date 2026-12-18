@@ -10,5 +10,332 @@
         "Pack.coefficient"
       ]
     }
+  },
+  "317369": {
+    "head": "c3e7705a1df77390beffcc76a33a28142d26576b",
+    "tree": "b38d357b9e67ad879ec0e2db3acbf24c33dd489a",
+    "packages": {
+      "mo-131288": [
+        "Oscillation.main",
+        "Oscillation.strong",
+        "Oscillation.nearby",
+        "Oscillation.propagate",
+        "Oscillation.of_point"
+      ]
+    }
+  },
+  "317372": {
+    "head": "60bcdbb74ce5a47d5a846baa5bfdd9baf018cb6d",
+    "tree": "7792b4310a0ac78b91b763652b24538653fd502e",
+    "packages": {
+      "mo-100099": [
+        "Mentor.lag",
+        "Mentor.distance",
+        "Mentor.growth",
+        "Mentor.extremes",
+        "Mentor.main",
+        "Mentor.evolution",
+        "Mentor.finalCount",
+        "Mentor.thin"
+      ]
+    }
+  },
+  "317374": {
+    "head": "43695969b328f8d04912923d8fc47212ab3a41e8",
+    "tree": "5fe1ce6f4d14de688f9b9907aa76425f10ff506f",
+    "packages": {
+      "mo-427663": [
+        "SeriesProblem.main",
+        "SeriesProblem.strict",
+        "SeriesProblem.effective",
+        "SeriesProblem.iff_halts",
+        "SeriesProblem.undecidable"
+      ]
+    }
+  },
+  "317375": {
+    "head": "21780edf545864591ca96531bcfcdaf1619de7a3",
+    "tree": "eb25c1584b0384f446c8fca775ff56404e73fba4",
+    "packages": {
+      "mo-349265": [
+        "CoreTriples.main",
+        "CoreTriples.cycles",
+        "CoreTriples.oneStep",
+        "CoreTriples.allCorrect",
+        "CoreTriples.correct"
+      ]
+    }
+  },
+  "317377": {
+    "head": "51c6f6f250809a002ffa33f4c6c5456725cf0b4d",
+    "tree": "08cb71ddc9ea8337eb054bf5eacfcbbc17b92b06",
+    "packages": {
+      "mo-260350": [
+        "Ratios.upper",
+        "Ratios.noConstant",
+        "Ratios.large"
+      ]
+    }
+  },
+  "317384": {
+    "head": "094c5e9efa172172f648fa0d69e70183c61eeeb0",
+    "tree": "6818de295247bd71f35a217a2b22a50ab9db83a0",
+    "packages": {
+      "oeis-a007390": [
+        "Cycle.stable_of_local",
+        "Cycle.thirdOK",
+        "Cycle.enumerated",
+        "Cycle.first",
+        "Cycle.second",
+        "Cycle.a007390",
+        "Cycle.a007392"
+      ],
+      "oeis-a133710": [
+        "Covers.step",
+        "Covers.translation",
+        "Covers.formula",
+        "Covers.actual",
+        "Covers.main"
+      ]
+    }
+  },
+  "317387": {
+    "head": "36a1298a07eac2c848b5056f7839c8b756c1b1b6",
+    "tree": "54549a2ee3a5583303301ddab9af847c03b5c6fc",
+    "packages": {
+      "oeis-a192826": [
+        "Cube.fibers",
+        "Cube.quotient_edge",
+        "Cube.distance",
+        "Cube.twice",
+        "Cube.howroyd",
+        "Cube.main"
+      ],
+      "oeis-a227917": [
+        "Plane.decomposition",
+        "Plane.size",
+        "Plane.stirling",
+        "Plane.formula",
+        "Plane.main"
+      ],
+      "oeis-a334745": [
+        "Coil.bij",
+        "Coil.inward",
+        "Coil.equilateral",
+        "Coil.reflection",
+        "Coil.covers",
+        "Coil.positive",
+        "Coil.rowwise",
+        "Coil.main"
+      ],
+      "oeis-a001277": [
+        "Runs.consecutive",
+        "Runs.forced_size",
+        "Runs.fiber_size",
+        "Runs.counting",
+        "Runs.single_count",
+        "Runs.fixed_count",
+        "Runs.a001277",
+        "Runs.a001278"
+      ]
+    }
+  },
+  "317388": {
+    "head": "4c753f1b4d12677518e739ed50971c765771f08b",
+    "tree": "915d25d0d5adc1506e9fd0a85e860aceab42064a",
+    "packages": {
+      "oeis-a268399": [
+        "Below.count",
+        "Below.descend",
+        "Below.d4",
+        "Below.printed",
+        "Below.order3",
+        "Below.order2",
+        "Below.main"
+      ],
+      "oeis-a368773": [
+        "Anti.main",
+        "Anti.recurrence"
+      ],
+      "oeis-a026163": [
+        "Rows.main",
+        "Rows.formula"
+      ]
+    }
+  },
+  "317390": {
+    "head": "08e6c9ec5e906c7de372d0cd8ef2598d18151f83",
+    "tree": "9a4306763ce256c30830d0bebafa9cc43593f906",
+    "packages": {
+      "mse-3754342": [
+        "Decimal.repeats",
+        "Decimal.numerator",
+        "Decimal.counterexample",
+        "Decimal.main"
+      ],
+      "mo-479120": [
+        "Row.main",
+        "Row.both",
+        "Row.exceptional",
+        "Row.upperStays"
+      ]
+    }
+  },
+  "317396": {
+    "head": "2f279cdd1bf80fc7a17352ba6fac31ddc47e0556",
+    "tree": "5cc11806a20a7a4a3b4c540574c1d3120e4b125b",
+    "packages": {
+      "oeis-a114698": [
+        "MinMat.inverse",
+        "MinMat.cube",
+        "MinMat.total",
+        "MinMat.main"
+      ],
+      "oeis-a301877": [
+        "Cows.blocks",
+        "Cows.formula",
+        "Cows.corrected",
+        "Cows.gf",
+        "Cows.certificate",
+        "Cows.fails",
+        "Cows.main"
+      ],
+      "oeis-a145647": [
+        "Wave.bound",
+        "Wave.main"
+      ],
+      "oeis-a233766": [
+        "Croft.indexed",
+        "Croft.same",
+        "Croft.all_terms",
+        "Croft.mismatch",
+        "Croft.main"
+      ]
+    }
+  },
+  "317399": {
+    "head": "aac378a4831baec1fa7f2c654ed989e1331011c5",
+    "tree": "0280eb4280debdf25d99a589824d9cccff5e5a64",
+    "packages": {
+      "mo-443664": [
+        "Cube.main",
+        "Cube.formula",
+        "Cube.normalized",
+        "Cube.binary_char",
+        "Cube.vertex"
+      ],
+      "mo-408662": [
+        "Sampling.sharp",
+        "Sampling.main",
+        "Sampling.signal",
+        "Sampling.dataBound"
+      ],
+      "mo-131975": [
+        "Smooth.main",
+        "Smooth.counterexample",
+        "Smooth.Plan.smooth",
+        "Smooth.Plan.equations"
+      ]
+    }
+  },
+  "317400": {
+    "head": "89b99fac7c06a07f248a8e4293d142be42791711",
+    "tree": "0ebff1a979a3ed86a494b8bf647b334c0c4fb321",
+    "packages": {
+      "mo-215206": [
+        "Lattice.main",
+        "Lattice.rectangles",
+        "Lattice.extension"
+      ],
+      "mo-222905": [
+        "Routes.main",
+        "Routes.detour",
+        "Routes.sharp",
+        "Routes.large",
+        "Routes.ambiguity",
+        "Routes.vanishing"
+      ],
+      "mo-299520": [
+        "Damping.main",
+        "Damping.barrier",
+        "Damping.critical",
+        "Damping.unbounded"
+      ],
+      "mo-301314": [
+        "Relu.main",
+        "Relu.extrema",
+        "Relu.commute",
+        "Relu.kernel"
+      ]
+    }
+  },
+  "317402": {
+    "head": "c692c33a62e89adc1e99b0548769d58eee2199c0",
+    "tree": "93539f1605448ce35b9ed4caba4ee9bfc9f88a16",
+    "packages": {
+      "mo-230382": [
+        "Split.main",
+        "Split.two"
+      ],
+      "mo-224351": [
+        "Simsun.bounds",
+        "Simsun.convergence"
+      ],
+      "mo-290585": [
+        "Closing.main",
+        "Closing.one",
+        "Closing.transpose_fails"
+      ],
+      "mo-277808": [
+        "Special.main",
+        "Special.sharp",
+        "Special.fraction",
+        "Special.few"
+      ]
+    }
+  },
+  "317404": {
+    "head": "f3a4abb9c7cdca35caafa597921ec2c453844355",
+    "tree": "0f331dbfd58394ef66d142bf32577a21ed9798ec",
+    "packages": {
+      "mo-320145": [
+        "Narrow.both",
+        "Narrow.lower",
+        "Narrow.exactWidth",
+        "Narrow.finiteTest",
+        "Narrow.equality",
+        "Narrow.countBound"
+      ],
+      "mo-302598": [
+        "Molien.main",
+        "Molien.association",
+        "Molien.decomposition",
+        "Molien.dimension"
+      ]
+    }
+  },
+  "317406": {
+    "head": "50c0e1bfcafac413b569f526ec26bf10229ec9c6",
+    "tree": "60819f4919ce26bb77f59751c0d75ae42efe4bc1",
+    "packages": {
+      "oeis-a045626": [
+        "Bend.other",
+        "Bend.recurrence",
+        "Bend.exists_chain",
+        "Bend.packing",
+        "Bend.integral",
+        "Bend.rational",
+        "Bend.main"
+      ],
+      "oeis-a092468": [
+        "Ratio.growth",
+        "Ratio.main"
+      ],
+      "oeis-a227054": [
+        "Tri.main",
+        "Tri.square",
+        "Tri.table"
+      ]
+    }
   }
 }
