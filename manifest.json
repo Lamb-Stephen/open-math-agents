@@ -1,0 +1,14 @@
+{
+  "317367": {
+    "head": "302d8dadfbed66e277deba4d53ae2c08350f79fb",
+    "tree": "128bdf6c4e060b1e48a9f6eb56ab3ef38d4942a3",
+    "packages": {
+      "mo-47413": [
+        "Pack.main",
+        "Pack.polynomial",
+        "Pack.leading",
+        "Pack.coefficient"
+      ]
+    }
+  }
+}
