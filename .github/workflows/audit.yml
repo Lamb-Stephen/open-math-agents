@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       max-parallel: 5
       matrix:
-        include: [{"pr": "317369", "head": "c3e7705a1df77390beffcc76a33a28142d26576b"}, {"pr": "317372", "head": "60bcdbb74ce5a47d5a846baa5bfdd9baf018cb6d"}, {"pr": "317374", "head": "43695969b328f8d04912923d8fc47212ab3a41e8"}, {"pr": "317375", "head": "21780edf545864591ca96531bcfcdaf1619de7a3"}, {"pr": "317377", "head": "51c6f6f250809a002ffa33f4c6c5456725cf0b4d"}, {"pr": "317384", "head": "094c5e9efa172172f648fa0d69e70183c61eeeb0"}, {"pr": "317387", "head": "36a1298a07eac2c848b5056f7839c8b756c1b1b6"}, {"pr": "317388", "head": "4c753f1b4d12677518e739ed50971c765771f08b"}, {"pr": "317390", "head": "08e6c9ec5e906c7de372d0cd8ef2598d18151f83"}, {"pr": "317396", "head": "2f279cdd1bf80fc7a17352ba6fac31ddc47e0556"}, {"pr": "317399", "head": "aac378a4831baec1fa7f2c654ed989e1331011c5"}, {"pr": "317400", "head": "89b99fac7c06a07f248a8e4293d142be42791711"}, {"pr": "317402", "head": "c692c33a62e89adc1e99b0548769d58eee2199c0"}, {"pr": "317404", "head": "f3a4abb9c7cdca35caafa597921ec2c453844355"}, {"pr": "317406", "head": "50c0e1bfcafac413b569f526ec26bf10229ec9c6"}]
+        include: [{"pr": "317375", "head": "21780edf545864591ca96531bcfcdaf1619de7a3"}]
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -35,9 +35,17 @@ jobs:
           ./elan-init -y --default-toolchain none
           export PATH="$HOME/.elan/bin:$PATH"
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-          lean --version
-          lake update
-          lake exe cache get
+          retry() {
+            for delay in 5 20 60; do
+              "$@" && return 0
+              sleep "$delay"
+            done
+            "$@"
+          }
+          retry lean --version
+          retry lake update
+          retry lake exe cache get
       - name: Rebuild all modules and audit the theorem list
         run: lake env python3 audit.py ${{ matrix.pr }}
+
 
