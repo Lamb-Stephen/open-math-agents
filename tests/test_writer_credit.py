@@ -903,6 +903,14 @@ class DurableCreditTest(unittest.TestCase):
             ids = query.split('ARRAY[')[1].split(']')[0].split(',')
             acks.append(ids)
             return '\n'.join(ids)
+        # Record preparation order before child processes can be reordered by the OS.
+        preparing = []
+        real_prepare = credit.prepare
+
+        def record_prepare(root, row, *args, **kwargs):
+            preparing.append(row['pr'])
+            return real_prepare(root, row, *args, **kwargs)
+
         with TemporaryDirectory() as temporary:
             root, pids, started = Path(temporary), Path(temporary) / 'pids', Path(temporary) / 'started'
             (root / 'base/tools').mkdir(parents=True)
@@ -918,6 +926,7 @@ class DurableCreditTest(unittest.TestCase):
                         patch.object(credit, 'FALLBACK_SECONDS', 5), \
                         patch.object(credit, 'PREP_MIN_SECONDS', 2, create=True), \
                         patch.object(credit_batch, 'BATCH_MIN_SECONDS', 2), patch.object(credit_batch, 'SINGLE_SECONDS', 4), \
+                        patch.object(credit, 'prepare', record_prepare), \
                         patch.object(credit, 'store', side_effect=store), \
                         patch.object(credit, 'batch_inputs', side_effect=lambda numbers, exact: {n: inputs[n] for n in numbers}), \
                         patch.object(credit, 'merged_sources', side_effect=lambda group, found: {
@@ -940,7 +949,8 @@ class DurableCreditTest(unittest.TestCase):
         # to their cap and unsent
         self.assertEqual(sends[0], list(range(1031, 1057)))
         self.assertLessEqual(len([pr for pr in started_prs if pr <= 1030]), 30)
-        self.assertLessEqual({1001, 1002, 1003, 1004}, set(started_prs[:8]))   # (round 8: the oldest slow rows first)
+        self.assertLessEqual({1001, 1002, 1003, 1004}, set(started_prs))
+        self.assertLessEqual({1001, 1002, 1003, 1004}, set(preparing[:8]))   # (round 8: the oldest slow rows first)
         self.assertLess(ended - began, 18 + 2)
         self.assertEqual(alive, [])
 

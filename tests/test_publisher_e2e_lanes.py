@@ -352,7 +352,11 @@ class LaneProducersEndToEnd(fixture.PublisherTest):
             real_step = publisher.step
 
             def step():
+                # The lane can offer rows between the count above and the publisher's
+                # selection. Keep the consumer idle until the rules change has landed.
                 rules_change()
+                if not changed:
+                    return 0.1
                 return real_step()
 
             publisher.step = step
